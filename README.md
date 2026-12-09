@@ -2,6 +2,8 @@
 
 A call-to-action block for Editor.js: an optional heading above a button the host places.
 
+![editorjs-cta in Editor.js](screenshot.png)
+
 ## Install
 
 ```
